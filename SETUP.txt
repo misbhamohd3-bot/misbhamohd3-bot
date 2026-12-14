@@ -1,0 +1,7 @@
+GitHub Profile README
+
+1. Create a GitHub repository whose name exactly matches your GitHub username.
+2. Upload README.md and the assets/ folder to the repository root.
+3. GitHub will display README.md on your profile.
+
+The profile PDF did not include a GitHub username or project links, so none were invented.
